@@ -1,9 +1,9 @@
-import requireErrorCause from './rules/require-error-cause';
+import requireErrorCause from "./rules/require-error-cause";
 
 export const rules = {
-  'require-error-cause': requireErrorCause,
+    "require-error-cause": requireErrorCause,
 };
 
 export default {
-  rules,
+    rules,
 };

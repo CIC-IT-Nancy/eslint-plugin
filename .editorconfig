@@ -13,10 +13,14 @@ tab_width = 4
 indent_size = 2
 tab_width = 2
 
-[package-lock.json]
+[package.json]
 indent_size = 2
 tab_width = 2
 
-[package.json]
+[*.yaml]
+indent_size = 2
+tab_width = 2
+
+[{tsconfig.{cjs,eslint,esm,types}.json,tsconfig.json}]
 indent_size = 2
 tab_width = 2

@@ -1,6 +1,7 @@
 {
   "name": "eslint-config-monorepo",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "pnpm run --parallel build"
   },

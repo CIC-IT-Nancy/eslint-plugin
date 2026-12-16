@@ -20,5 +20,8 @@
     "declaration": false,
     "declarationMap": false,
     "removeComments": true,
+  },
+  "tsc-alias": {
+    "resolveFullPaths": true
   }
 }

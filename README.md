@@ -104,4 +104,4 @@ This project is licensed under the **LGPL-3.0** license (GNU Lesser General Publ
 
 ## AI Assistance
 
-Some of the ESLint rules in this project were created with the assistance of AI.
+Some of the ESLint rules, readme and docs in this project were created with the assistance of AI.

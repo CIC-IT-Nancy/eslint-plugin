@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "pnpm run --parallel build"
+    "build": "pnpm --filter eslint-plugin build && pnpm --filter eslint-config-base build && pnpm --filter eslint-config-typescript build"
   },
   "devDependencies": {
     "@cic-it-nancy/eslint-config-typescript": "workspace:*",

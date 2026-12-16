@@ -1,0 +1,60 @@
+{
+  "name": "@cic-it-nancy/eslint-config-base",
+  "version": "1.0.0",
+  "description": "Base ESLint config",
+  "license": "LGPL-3.0",
+  "author": "CIC-IT Nancy",
+  "repository": "https://github.com/CIC-IT-Nancy/eslint-plugin",
+  "bugs": "https://github.com/CIC-IT-Nancy/eslint-plugin/issues",
+  "contributors": [
+    {
+      "name": "Pierre 'AlasDiablo' M",
+      "url": "https://github.com/AlasDiablo"
+    }
+  ],
+  "scripts": {
+    "build": "tsc -b ./tsconfig.cjs.json ./tsconfig.esm.json ./tsconfig.types.json"
+  },
+  "type": "module",
+  "main": "./lib/cjs/index.js",
+  "module": "./lib/esm/index.js",
+  "types": "./lib/types/index.d.ts",
+  "files": [
+    "./lib/*"
+  ],
+  "exports": {
+    ".": {
+      "import": "./lib/esm/index.js",
+      "require": "./lib/cjs/index.js",
+      "types": "./lib/types/index.d.ts"
+    },
+    "./recommended": {
+      "import": "./lib/esm/recommended.js",
+      "require": "./lib/cjs/recommended.js",
+      "types": "./lib/types/recommended.d.ts"
+    },
+    "./strict": {
+      "import": "./lib/esm/strict.js",
+      "require": "./lib/cjs/strict.js",
+      "types": "./lib/types/strict.d.ts"
+    }
+  },
+  "peerDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0"
+  },
+  "dependencies": {
+    "@cic-it-nancy/eslint-plugin": "workspace:*",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.7"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  },
+  "keywords": [
+    "eslint",
+    "eslint-config",
+    "base"
+  ]
+}

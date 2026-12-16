@@ -1,0 +1,14 @@
+{
+  "name": "eslint-config-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "pnpm run --parallel build"
+  },
+  "devDependencies": {
+    "@cic-it-nancy/eslint-config-typescript": "workspace:*",
+    "@eslint/js": "~9.39.5",
+    "eslint": "~9.39.5",
+    "globals": "~17.15.0",
+    "typescript": "~6.0.3"
+  }
+}

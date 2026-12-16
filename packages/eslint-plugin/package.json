@@ -1,0 +1,38 @@
+{
+  "name": "@cic-it-nancy/eslint-plugin",
+  "version": "1.0.0",
+  "description": "ESLint plugin containing custom rules",
+  "license": "LGPL-3.0",
+  "author": "CIC-IT Nancy",
+  "repository": "https://github.com/CIC-IT-Nancy/eslint-plugin",
+  "bugs": "https://github.com/CIC-IT-Nancy/eslint-plugin/issues",
+  "contributors": [
+    {
+      "name": "Pierre 'AlasDiablo' M",
+      "url": "https://github.com/AlasDiablo"
+    }
+  ],
+  "scripts": {
+    "build": "tsc -b ./tsconfig.cjs.json ./tsconfig.esm.json ./tsconfig.types.json"
+  },
+  "type": "module",
+  "main": "./lib/cjs/index.js",
+  "module": "./lib/esm/index.js",
+  "types": "./lib/types/index.d.ts",
+  "files": [
+    "./lib/*"
+  ],
+  "peerDependencies": {
+    "@typescript-eslint/utils": "^8.0.0",
+    "eslint": "^9.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/utils": "~8.74.0",
+    "typescript": "~6.0.3"
+  },
+  "keywords": [
+    "eslint",
+    "eslint-plugin",
+    "rules"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "name": "@cic-it-nancy/eslint-config-base",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Base ESLint config",
   "license": "LGPL-3.0",
   "author": "CIC-IT Nancy",

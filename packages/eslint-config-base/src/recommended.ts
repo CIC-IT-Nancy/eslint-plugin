@@ -2,9 +2,13 @@ import js from "@eslint/js";
 import { defineConfig } from "eslint/config";
 import importPlugin from "eslint-plugin-import";
 import prettierRecommended from "eslint-plugin-prettier/recommended";
+import cicItPlugin from "@cic-it-nancy/eslint-plugin";
 
 const recommended = defineConfig({
     extends: [js.configs.recommended, importPlugin.flatConfigs.recommended, prettierRecommended],
+    plugins: {
+        "@cic-it-nancy/eslint-plugin": cicItPlugin,
+    },
     rules: {
         // === JavaScript Best Practices ===
         // Enforce curly braces for all control flow statements
@@ -71,7 +75,7 @@ const recommended = defineConfig({
 
         // === Custom Rules ===
         // Require a cause property when throwing Error instances
-        "cic-it-nancy-eslint-plugin/require-error-cause": "warn",
+        "@cic-it-nancy/eslint-plugin/require-error-cause": "warn",
     },
 });
 

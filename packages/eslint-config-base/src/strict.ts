@@ -1,13 +1,9 @@
 import recommended from "./recommended";
 
-import cicItPlugin from "@cic-it-nancy/eslint-plugin";
 import { defineConfig } from "eslint/config";
 
 const strict = defineConfig({
     extends: [recommended],
-    plugins: {
-        "cic-it-nancy-eslint-plugin": cicItPlugin,
-    },
     rules: {
         // === Type Checking ===
         // Enforce valid typeof comparisons (with string literals disabled)
@@ -66,7 +62,7 @@ const strict = defineConfig({
 
         // === Custom Rules ===
         // Require a cause property when throwing Error instances
-        "cic-it-nancy-eslint-plugin/require-error-cause": "error",
+        "@cic-it-nancy/eslint-plugin/require-error-cause": "error",
     },
 });
 
